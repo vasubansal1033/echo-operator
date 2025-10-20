@@ -1,0 +1,9 @@
+apiVersion: example.com/v1alpha1
+kind: EchoServer
+metadata:
+  name: my-echoserver
+  namespace: default
+spec:
+  replicas: 3
+  message: "Hello from my custom operator!"
+  port: 8080
